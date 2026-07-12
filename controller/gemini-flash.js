@@ -7,7 +7,7 @@ export async function geminiResponse(userPrompt) {
       baseURL: "https://generativelanguage.googleapis.com/v1beta/openai/",
     });
     const response = await openai.chat.completions.create({
-      model: "gemini-2.5-flash",
+      model: process.env.CANDIDATE1,
       max_completion_tokens: 1024,
       messages: [
         {

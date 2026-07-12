@@ -15,7 +15,7 @@ export async function evaluatorResponse(prompt) {
     });
 
     const response = await client.chat.completions.create({
-      model: "tencent/hy3:free",
+      model: process.env.EVALUATOR,
       stream: true,
       messages: [
         {

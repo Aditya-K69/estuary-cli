@@ -10,7 +10,7 @@ Prioritize accuracy, clarity, relevance, and completeness in every response.
 
 const gptAgent = new Agent({
   name: "GPT Agent",
-  model: "gpt-4o-mini",
+  model: process.env.CANDIDATE2,
   modelSettings: {
     maxTokens: 1024,
   },
